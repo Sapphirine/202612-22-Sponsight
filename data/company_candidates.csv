@@ -1,0 +1,99 @@
+board,company,key,posts,exact_n,exact_names,cand_names
+affirm,Affirm,affirm,227,651,"AFFIRM, INC.; Affirm, Inc.","AFFIRM, INC. (433) | Affirm, Inc. (218) | AFFIRM Entertainment, Inc. (2) | Affirm Entertainment LLC (2) | Affirm Background Screening, Inc. (2)"
+airbnb,Airbnb,airbnb,188,1081,"AIRBNB, INC.; Airbnb, Inc.","AIRBNB, INC. (909) | Airbnb, Inc. (172) | AIRBNB PAYMENTS, INC. (4)"
+airtable,Airtable,airtable,9,0,,
+anthropic,Anthropic,anthropic,676,0,,"Anthropic, PBC (403) | Anthropic, PBC d/b/a Anthropic, Inc. (35)"
+anyscale,anyscale,anyscale,24,114,"Anyscale, Inc.; Anyscale, Inc. ","Anyscale, Inc. (113) | Anyscale, Inc.  (1)"
+appian,Appian Corporation ,appian,156,206,Appian Corporation ; Appian Corporation,Appian Corporation  (143) | Appian Corporation (63) | Appian Infotech Inc. (16) | APPIAN WAY ENERGY PARTNERS LLC (9) | Appian Way Asset Management LP (2)
+archer,Archer Veterinary Clinic,archer veterinary clinic,1,0,,
+asana,Asana,asana,106,390,"Asana, Inc.; Asana, Inc. ","Asana, Inc. (384) | Asana, Inc.  (6) | Asana Partners Payroll Services, LLC (5)"
+ashby,ashby,ashby,72,0,,
+astranis,Astranis,astranis,165,0,,
+baseten,baseten,baseten,114,50,"Baseten Labs, Inc.; Baseten Labs, Inc; Baseten Labs, Inc. ","Baseten Labs, Inc. (33) | Baseten Labs, Inc (9) | Baseten Labs, Inc.  (7) | Baseten Labs Inc. (1)"
+benchling,benchling,benchling,59,102,"Benchling, Inc.; BENCHLING, INC.","Benchling, Inc. (100) | BENCHLING, INC. (2)"
+bitwarden,Bitwarden,bitwarden,33,0,,
+blacksky,BlackSky,blacksky,32,0,,
+braze,Braze,braze,374,73,"Braze, Inc.; Braze, Inc; Braze, Inc. ","Braze, Inc. (62) | Braze, Inc (7) | Braze, Inc.  (2) | Braze Inc. (1) | BRAZE INC  (1)"
+brex,Brex,brex,261,283,"Brex Inc.; Brex LLC; Brex, Inc.","Brex Inc. (264) | Brex LLC (14) | Brex, Inc. (4) | BREX, INC. (1)"
+carta,Carta,carta,76,0,,"eShares, Inc. DBA Carta (56) | Carta Healthcare, Inc. (3)"
+cerebras,cerebras,cerebras,109,0,,"CEREBRAS SYSTEMS INC. (128) | Cerebras Systems, Inc. (6)"
+chime,"Chime Financial, Inc",chime financial,76,562,"Chime Financial, Inc.; Chime Financial Inc. ; Chime Financial Inc.","Chime Financial, Inc. (425) | Chime Financial Inc.  (123) | Chime Financial Inc. (14) | Chime, Inc.  (1)"
+cloudflare,Cloudflare,cloudflare,541,643,"CLOUDFLARE, INC.","CLOUDFLARE, INC. (643)"
+cohere,cohere,cohere,110,63,"Cohere US, Inc.; Cohere Technologies Inc.; Cohere US Inc.","Cohere Health, Inc. (52) | Cohere US, Inc. (52) | Cohere Health, Inc.  (45) | Cohere Technologies Inc. (9) | Cohere US Inc. (2)"
+coinbase,Coinbase,coinbase,257,822,"Coinbase, Inc.; Coinbase, Inc. ","Coinbase, Inc. (716) | Coinbase, Inc.  (106) | Coinbase Custody Trust Company, LLC (2) | Coinbase Crypto Services, LLC  (1) | Coinbase Crypto Services, LLC (1)"
+coursera,Coursera,coursera,36,128,"Coursera, Inc. ; Coursera, Inc.; Coursera Inc.","Coursera, Inc.  (47) | Coursera, Inc. (41) | Coursera Inc. (39) | Coursera Inc (1)"
+crusoe,crusoe,crusoe,279,62,Crusoe Technologies LLC,"Crusoe Energy Systems, Inc. (126) | Crusoe Technologies LLC (62) | Crusoe Energy Systems LLC (61) | Crusoe Energy Systems, LLC. (6)"
+databricks,Databricks,databricks,824,1895,"Databricks, Inc.; Databricks, Inc. ","Databricks, Inc. (1349) | Databricks, Inc.  (546)"
+datadog,Datadog,datadog,395,388,"Datadog, Inc.","Datadog, Inc. (388)"
+decagon,decagon,decagon,91,0,,"Decagon AI, Inc. (34)"
+discord,Discord,discord,31,199,"Discord, Inc.; Discord Inc.","Discord, Inc. (195) | Discord Inc. (4)"
+dropbox,Dropbox,dropbox,83,733,"Dropbox, Inc.; DROPBOX, INC.; Dropbox Inc.","Dropbox, Inc. (704) | DROPBOX, INC. (22) | Dropbox Inc. (3) | Dropbox, Inc.  (3) | DropBox, Inc. (1)"
+duolingo,Duolingo,duolingo,62,260,"Duolingo, Inc.","Duolingo, Inc. (260)"
+elastic,Elastic,elastic,364,0,,"Elastic Computing Solutions, Inc. (1)"
+elevenlabs,elevenlabs,elevenlabs,91,0,,
+etched,etched,etched,119,27,"Etched, Inc.; Etched, Inc; Etched","Etched.ai, Inc. (52) | Etched, Inc. (21) | Etched, Inc (5) | Etched Media Corporation (1) | Etched (1)"
+fastly,Fastly,fastly,49,56,"Fastly, Inc. ; Fastly, Inc","Fastly, Inc.  (44) | Fastly, Inc (12)"
+figma,Figma,figma,139,226,"Figma, Inc.; Figma, Inc. ","Figma, Inc. (223) | Figma, Inc.  (3)"
+fireworks,fireworks,fireworks,104,0,,"Fireworks.ai, Inc. (88) | Fireworks Galleries LLC (2)"
+fivetran,Fivetran ,fivetran,180,80,"Fivetran, Inc. ; Fivetran, Inc.; FIVETRAN INC.","Fivetran, Inc.  (50) | Fivetran, Inc. (16) | FIVETRAN INC. (5) | Fivetran Inc. (5) | Fivetran (2) | Fivetran Inc (2)"
+flexport,Flexport,flexport,214,384,"Flexport, Inc.; FLEXPORT, INC.; Flexport Inc.","Flexport, Inc. (308) | FLEXPORT, INC. (75) | Flexport Inc. (1)"
+gitlab,GitLab,gitlab,229,0,,GitLab Foundation (2)
+greenhouse,Greenhouse,greenhouse,14,0,,"Greenhouse Software, Inc. (8) | THE OHIO GREENHOUSE COMPANY (2) | Greenhouse Capital Management LLC (1)"
+gusto,"Gusto, Inc.",gusto,83,234,"Gusto, Inc.","Gusto, Inc. (234)"
+harvey,harvey,harvey,355,1,Harvey & Company LLC,"Harvey Nash Inc. (295) | Harvey Nash Inc.  (64) | Harvey Nash, Inc. (38) | HARVEY AI CORPORATION (36) | Harvey Mudd College (22) | Harvey AI Corporation (7)"
+hex,hex,hex,46,8,"Hex Technologies Inc.; Hex, Inc","Hex Technologies Inc. (7) | Hex, Inc (1)"
+ideogram,ideogram,ideogram,2,0,,Ideogram AI (US) Inc. (1)
+instacart,Instacart,instacart,104,0,,
+khanacademy,Khan Academy,khan academy,6,7,"Khan Academy, Inc.","Academy, LTD (146) | Khan Academy, Inc. (7) | Academy, LTD  (7) | Khan Inc (2) | Khan Inc. (2) | Academy, Inc. (1)"
+kodiak,Kodiak,kodiak,45,0,,"Kodiak Island Borough School District (63) | Kodiak Robotics, Inc. (29) | Kodiak Robotics, Inc (25) | Kodiak Sciences Inc. (24) | Kodiak Solutions LLC (11) | Kodiak Robotics, inc. (9)"
+lambda,lambda,lambda,112,41,"Lambda, Inc.; Lambda Labs, Inc.; Lambda Technologies, LLC","Lambda, Inc. (38) | TDK-LAMBDA AMERICAS INC. (10) | LAMBDA SOFTWARE SERVICES (9) | Lambda Tech Solutions LLC (8) | LAMBDA SOFTWARE SERVICES LLC (8) | RF-Lambda USA Inc. (3)"
+lattice,Lattice,lattice,5,6,"Lattice Group, Inc.; Lattice Labs US, Ltd.","LATTICE SEMICONDUCTOR CORPORATION (56) | Lattice Group, Inc. (4) | Lattice Point LLC (2) | Lattice Labs US, Ltd. (2)"
+launchdarkly,LaunchDarkly,launchdarkly,35,0,,
+linear,linear,linear,31,16,Linear Labs LLC,"Linear Labs LLC (16) | Thomson Linear LLC (8) | LINEAR SIGNS, INC. (4) | Linear B Partners LP (3) | Linear Stats Inc (3) | Linear Signs Inc  (2)"
+lovable,lovable,lovable,77,1,Lovable Labs Incorporated,Lovable Labs Incorporated (1)
+lucidmotors,Lucid Motors,lucid motors,534,0,,"Lucid USA, Inc. (2577) | Lucid Group USA, Inc. (59) | LUCID TECHNOLOGIES INC (21) | Lucid Technologies, Inc. (20) | Lucid Holdings, Inc. (19) | Lucid Technologies LLC (16)"
+lyft,Lyft,lyft,140,823,"LYFT, INC.; LYFT, Inc.; Lyft, Inc.","LYFT, INC. (437) | LYFT, Inc. (295) | Lyft, Inc. (91)"
+mercor,mercor,mercor,99,0,,Mercor.io Corporation (85)
+mixpanel,Mixpanel,mixpanel,37,70,Mixpanel Inc.; MIXPANEL INC.; MIXPANEL INC,Mixpanel Inc. (60) | MIXPANEL INC. (6) | MIXPANEL INC (2) | MIXPANEL (1) | Mixpanel Inc (1)
+modal,modal,modal,63,17,"Modal Labs, Inc.","Modal Labs, Inc. (17) | MODAL MOTORS, INC. (2)"
+mongodb,MongoDB,mongodb,432,706,"MONGODB, INC.; MongoDB ; MongoDB, Inc.","MONGODB, INC. (699) | MongoDB  (5) | MongoDB, Inc. (1) | MongoDB, Inc.  (1)"
+newrelic,New Relic,new relic,41,57,"New Relic, Inc.; New Relic Inc. ; New Relic, Inc. ","New Relic, Inc. (34) | New Relic Inc.  (17) | New New Inc (4) | New Relic, Inc.  (2) |   New Relic, Inc.    (1) |    New Relic, Inc.   (1)"
+nextdoor,Nextdoor,nextdoor,26,207," Nextdoor, Inc.; Nextdoor, Inc.; Nextdoor, Inc. "," Nextdoor, Inc. (129) | Nextdoor, Inc. (48) | Nextdoor, Inc.  (18) | Nextdoor,  Inc.  (11) | NEXTDOOR, INC. (1)"
+notion,notion,notion,174,131,"Notion Labs, Inc.; Notion Labs Inc.","Notion Labs, Inc. (130) | Epic Notion LLC (3) | Notion Labs Inc. (1)"
+nuro,Nuro,nuro,91,409,"Nuro, Inc.; Nuro, Inc","Nuro, Inc. (241) | Nuro, Inc (168)"
+okta,Okta,okta,346,702,"Okta, Inc. ; Okta, Inc.; OKTA, INC.","Okta, Inc.  (410) | Okta, Inc. (290) | OKTA, INC. (2) | OKTA SOLUTIONS LLC (2)"
+openai,openai,openai,883,515,"OpenAI OpCo, LLC; OpenAI, LP; OpenAI, L.L.C.","OpenAI OpCo, LLC (493) | OpenAI, LP (20) | OpenAI, L.L.C. (2)"
+pagerduty,PagerDuty,pagerduty,51,41,"PAGERDUTY, INC.","PAGERDUTY, INC. (41)"
+peloton,Peloton,peloton,48,31,"Peloton Group, LLC","Peloton Interactive, Inc. (386) | Peloton Group, LLC (31)"
+perplexity,perplexity,perplexity,145,0,,"Perplexity AI, Inc. (51)"
+pika,pika,pika,17,0,,PIKA International Inc. (1)
+pinterest,Pinterest,pinterest,140,1628,"Pinterest, Inc.","Pinterest, Inc. (1628)"
+posthog,posthog,posthog,11,0,,
+ramp,ramp,ramp,184,0,,Ramp Business Corporation (136)
+reddit,Reddit,reddit,178,422,"Reddit, Inc. ; Reddit, Inc.","Reddit, Inc.  (355) | Reddit, Inc. (67)"
+replit,replit,replit,37,59,"Replit, Inc.; Replit Inc.; Replit Inc","Replit, Inc. (32) | Replit Inc. (17) | Replit Inc (8) | Replit, Inc.  (2)"
+robinhood,Robinhood,robinhood,176,2,Robinhood Group,"Robinhood Markets, Inc. (977) | Robinhood Group (2) | ROBINHOOD MARKETS, INC (1) | Robinhood Markets,Inc (1)"
+rubrik,Rubrik Job Board,rubrik job board,230,0,,"Rubrik, Inc. (578) | Rubrik, Inc.  (53)"
+runway,runway,runway,3,1,Runway Technologies Inc.,"Runway AI, Inc. (31) | Rent the Runway, Inc. (10) | RENT THE RUNWAY, INC. (8) | Runway Growth Capital LLC (3) | Rent the Runway, INC (2) | Runway AI, Inc  (1)"
+samsara,Samsara,samsara,307,330,Samsara Inc.; SAMSARA INC.; SAMSARA INC,"Samsara Inc. (226) | SAMSARA INC. (99) | SAMSARA INC (5) | Samsara BioCapital, LLC (3) | Samsara Networks, Inc.  (1)"
+scaleai,Scale AI,scale ai,160,340,"Scale AI, Inc.; Scale AI, Inc; Scale AI, Inc. ","Scale AI, Inc. (325) | AI TECHNOLOGIES LLC (52) | Scale AI, Inc (6) | Scale AI, Inc.  (4) | Scale AI (3) | Scale Labs, Inc. (3)"
+sierra,sierra,sierra,199,56,"Sierra Technologies, Inc.","Sierra Consulting Inc (103) | Sierra Digital Inc (60) | Sierra Technologies, Inc. (56) | Sierra-Cedar, LLC (52) | CLINICA SIERRA VISTA (40) | High Sierra Pools, Inc (22)"
+smartsheet,Smartsheet,smartsheet,81,309,"SMARTSHEET INC.; Smartsheet, Inc.; Smartsheet Inc.","SMARTSHEET INC. (222) | Smartsheet, Inc. (66) | Smartsheet Inc. (20) | SMARTSHEET, INC. (1)"
+sofi,SoFi,sofi,59,0,,SoFi Bank N.A. (19)
+spire,Spire,spire,22,44,"Spire Inc.; Spire, Inc.; SPIRE, INC.","Blue Spire, Inc.  (68) | Spire Inc. (24) | Spire, Inc. (19) | Spire Consulting Group, LLC (8) | Spire Global Subsidiary, Inc. (6) | Spire Engineering Services LLC (3)"
+squarespace,Squarespace,squarespace,22,104,"SQUARESPACE, INC.","SQUARESPACE, INC. (104)"
+stripe,Stripe,stripe,735,1444,"Stripe, Inc.; Stripe, LLC","Stripe, Inc. (1178) | Stripe, LLC (266) | Stripe MALPB (3) | Stripe Payments Company (2)"
+sumologic,Sumo Logic,sumo logic,26,171,"SUMO LOGIC INC.; SUMO LOGIC, INC.; Sumo Logic, Inc.","SUMO LOGIC INC. (123) | SUMO LOGIC, INC. (47) | Sumo Holdings, LLC (4) | Sumo Logic, Inc. (1) | SUMO Group Inc. (1)"
+suno,suno,suno,51,14,"Suno, Inc.; Suno Inc.","Suno, Inc. (11) | Suno Software, Inc (4) | Suno Inc. (3)"
+supabase,supabase,supabase,81,1,"Supabase, Inc.","Supabase, Inc. (1)"
+tavus,tavus,tavus,19,15,Tavus Inc.,Tavus Inc. (15)
+toast,Toast,toast,273,211,"Toast, Inc.; Toast, Inc. ; Toast, Inc","Toast, Inc. (196) | Toast, Inc.  (6) | Toast, Inc (5) | Toast (2) | Toast Inc. (2) | Toast Wedding Films, Inc.  (1)"
+twilio,Twilio,twilio,98,1144,"Twilio, Inc.; Twilio Inc.","Twilio, Inc. (1136) | Twilio Inc. (8)"
+upstart,Upstart,upstart,76,0,,"Upstart Network, Inc. (444) | UPSTART EDUCATION, INC. (1)"
+vanta,vanta,vanta,48,67,Vanta Inc. ,Vanta Inc.  (67)
+vercel,Vercel,vercel,83,29,"Vercel Inc.; Vercel, Inc.","Vercel Inc. (15) | Vercel, Inc. (14)"
+verkada,Verkada,verkada,344,356,"Verkada, Inc; Verkada, Inc.; Verkada, Inc. ","Verkada, Inc (199) | Verkada, Inc. (89) | Verkada, Inc.  (45) | Verkada Inc. (20) | Verkada Inc (3)"
+watershed,watershed,watershed,45,35,"Watershed Technology, Inc.","Watershed Technology, Inc. (35) | The Watershed Research and Training Center (2) | Watershed Geosynthetics, LLC (2) | Watershed Informatics, Inc. (2) | The Watershed Research & Training Center (2) | Watershed Informatics, Inc (1)"
+yext,Yext,yext,28,77,"Yext, Inc. ","Yext, Inc.  (77)"
+zscaler,Zscaler,zscaler,359,878,"Zscaler, Inc.; ZSCALER, INC.; Zscaler, Inc. ","Zscaler, Inc. (871) | ZSCALER, INC. (6) | Zscaler, Inc.  (1)"
+zuora,Zuora,zuora,42,217,"Zuora, Inc.; Zuora, Inc. ; Zuora, Inc ","Zuora, Inc. (137) | Zuora, Inc.  (74) | Zuora, Inc  (3) | Zuora Inc.  (2) | Zuora Inc. (1)"

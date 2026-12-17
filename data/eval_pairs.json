@@ -1,0 +1,29 @@
+{
+ "n": 98,
+ "human_yes": 56,
+ "sys": {
+  "precision": 0.883,
+  "recall_in_sample": 0.946,
+  "f1": 0.914,
+  "f1_ci": [
+   0.852,
+   0.959
+  ],
+  "tp": 53,
+  "fp": 7,
+  "fn": 3
+ },
+ "base": {
+  "precision": 0.951,
+  "recall_in_sample": 0.696,
+  "f1": 0.804,
+  "f1_ci": [
+   0.713,
+   0.88
+  ],
+  "tp": 39,
+  "fp": 2,
+  "fn": 17
+ },
+ "note": "Nuo revised 2 rows (Watershed Informatics, Scale Labs: yes->no) after checking company legal names on official privacy policies; original sys F1 0.898, base 0.788 before revision."
+}

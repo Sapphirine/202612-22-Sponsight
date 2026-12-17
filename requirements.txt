@@ -1,0 +1,12 @@
+pandas
+pyarrow
+pyspark
+scikit-learn
+scipy
+rapidfuzz
+requests
+openpyxl
+anthropic>=0.40
+streamlit>=1.50,<2
+plotly>=5,<7
+apache-airflow

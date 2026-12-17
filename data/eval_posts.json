@@ -1,0 +1,214 @@
+{
+ "n_labeled": 137,
+ "n_unsure": 0,
+ "rounds": {
+  "round_1": 91,
+  "round_2": 46
+ },
+ "llm": {
+  "accuracy": 0.905,
+  "acc_ci": [
+   0.854,
+   0.949
+  ],
+  "kappa": 0.869,
+  "kappa_ci": [
+   0.794,
+   0.93
+  ],
+  "precision": {
+   "explicit_yes": [
+    1.0,
+    16
+   ],
+   "explicit_no": [
+    0.976,
+    42
+   ],
+   "auth_required": [
+    0.763,
+    38
+   ],
+   "silent": [
+    0.927,
+    41
+   ]
+  },
+  "confusion": [
+   [
+    16,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    41,
+    4,
+    3
+   ],
+   [
+    0,
+    0,
+    29,
+    0
+   ],
+   [
+    0,
+    1,
+    5,
+    38
+   ]
+  ]
+ },
+ "rule": {
+  "accuracy": 0.759,
+  "acc_ci": [
+   0.686,
+   0.825
+  ],
+  "kappa": 0.664,
+  "kappa_ci": [
+   0.566,
+   0.756
+  ],
+  "precision": {
+   "explicit_yes": [
+    0.308,
+    13
+   ],
+   "explicit_no": [
+    0.974,
+    39
+   ],
+   "auth_required": [
+    0.794,
+    34
+   ],
+   "silent": [
+    0.686,
+    51
+   ]
+  },
+  "confusion": [
+   [
+    4,
+    0,
+    4,
+    8
+   ],
+   [
+    3,
+    38,
+    1,
+    6
+   ],
+   [
+    0,
+    0,
+    27,
+    2
+   ],
+   [
+    6,
+    1,
+    2,
+    35
+   ]
+  ]
+ },
+ "role_specific": {
+  "n": 59,
+  "agree": 0.932
+ },
+ "note": "Pooled: round 1 (91 posts, rules tuned on these) + round 2 (46 posts drawn after the rules were fixed, 4 Claude errors). Round-1 and round-2 rows were labeled by different annotators.",
+ "round3_new_employers": {
+  "note": "Third hand-labeling round on the added employers; posts are stratified by group (not a random sample), so the overall % is not a population estimate. The E-Verify fix was learned from three rows in this sample, so the last Claude figure is not an independent test.",
+  "posts": {
+   "n_labeled": 57,
+   "n_unsure": 3,
+   "claude_raw": {
+    "correct": 45,
+    "acc": 0.7894736842105263
+   },
+   "claude_after_fixes_1_to_3": {
+    "correct": 51,
+    "acc": 0.8947368421052632
+   },
+   "claude_after_everify_fix": {
+    "correct": 54,
+    "acc": 0.9473684210526315
+   },
+   "keyword_rules": {
+    "correct": 46,
+    "acc": 0.8070175438596491
+   },
+   "by_group": {
+    "auth": {
+     "n": 10,
+     "claude_after_fixes_1_to_3": 7,
+     "claude_after_everify_fix": 10,
+     "rules": 7
+    },
+    "no_by_claude": {
+     "n": 11,
+     "claude_after_fixes_1_to_3": 11,
+     "claude_after_everify_fix": 11,
+     "rules": 11
+    },
+    "no_by_rule_override": {
+     "n": 12,
+     "claude_after_fixes_1_to_3": 9,
+     "claude_after_everify_fix": 9,
+     "rules": 9
+    },
+    "silent_with_keywords": {
+     "n": 12,
+     "claude_after_fixes_1_to_3": 12,
+     "claude_after_everify_fix": 12,
+     "rules": 9
+    },
+    "yes": {
+     "n": 12,
+     "claude_after_fixes_1_to_3": 12,
+     "claude_after_everify_fix": 12,
+     "rules": 10
+    }
+   },
+   "misses": [
+    {
+     "no": 2,
+     "company": "Hearst",
+     "group": "no_by_rule_override",
+     "claude": "explicit_no",
+     "human": "silent"
+    },
+    {
+     "no": 45,
+     "company": "Sprout Social",
+     "group": "no_by_rule_override",
+     "claude": "explicit_no",
+     "human": "silent"
+    },
+    {
+     "no": 54,
+     "company": "inovalon",
+     "group": "no_by_rule_override",
+     "claude": "explicit_no",
+     "human": "silent"
+    }
+   ]
+  },
+  "company_matches": {
+   "n": 40,
+   "same": 37,
+   "acc": 0.925,
+   "wrong": [
+    "CAMP -> Camp Systems International Inc.",
+    "Knit -> Knit Technologies Inc.",
+    "Array -> Array Technologies Inc."
+   ],
+   "removed_from_data": true
+  }
+ }
+}

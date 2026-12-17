@@ -1,0 +1,84 @@
+{
+ "target": "files >=1 certified NEW-EMPLOYMENT H-1B LCA (a new foreign hire) in the next fiscal year; continuing-employment renewals do not count",
+ "baseline": "had >=1 new-employment LCA last year",
+ "baseline_filed_last_year": {
+  "val": {
+   "n": 40731,
+   "base_rate": 0.4449682060347156,
+   "auc": 0.8004982804889592,
+   "ap": 0.770792541420913,
+   "p_at_top5pct": 0.9567779960707269
+  },
+  "test": {
+   "n": 51113,
+   "base_rate": 0.3421830062802027,
+   "auc": 0.8071403738221545,
+   "ap": 0.711365976844253,
+   "p_at_top5pct": 0.9444227005870841
+  }
+ },
+ "logistic_regression": {
+  "val": {
+   "n": 40731,
+   "base_rate": 0.4449682060347156,
+   "auc": 0.8001666419885826,
+   "ap": 0.7798158002516833,
+   "p_at_top5pct": 0.9503929273084479
+  },
+  "test": {
+   "n": 51113,
+   "base_rate": 0.3421830062802027,
+   "auc": 0.7919652269802858,
+   "ap": 0.7032183189793391,
+   "p_at_top5pct": 0.9244618395303327
+  }
+ },
+ "gradient_boosted_trees": {
+  "val": {
+   "n": 40731,
+   "base_rate": 0.4449682060347156,
+   "auc": 0.8111762679838629,
+   "ap": 0.7925787898122107,
+   "p_at_top5pct": 0.9656188605108055
+  },
+  "test": {
+   "n": 51113,
+   "base_rate": 0.3421830062802027,
+   "auc": 0.8166740178789713,
+   "ap": 0.7346977211789186,
+   "p_at_top5pct": 0.9487279843444227
+  }
+ },
+ "segments_test_gbt": {
+  "0 last yr": {
+   "n": 27186,
+   "actual": 0.1555580077981314,
+   "auc": 0.6826230422688833
+  },
+  "1-4": {
+   "n": 18110,
+   "actual": 0.4619547211485367,
+   "auc": 0.6888170661646739
+  },
+  "5-19": {
+   "n": 4648,
+   "actual": 0.8119621342512908,
+   "auc": 0.7265907043131434
+  },
+  "20+": {
+   "n": 1169,
+   "actual": 0.9589392643284859,
+   "auc": 0.8199338388343741
+  }
+ },
+ "top_logit_features": {
+  "log_total": 0.888,
+  "log_new0": 0.372,
+  "log_new1": 0.274,
+  "states": 0.23,
+  "log_n1": 0.21,
+  "trend": 0.203,
+  "new_share": 0.177,
+  "yrs_new_active": 0.163
+ }
+}

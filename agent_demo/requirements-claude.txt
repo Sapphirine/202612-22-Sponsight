@@ -1,0 +1,4 @@
+-r requirements.txt
+anthropic>=0.40
+streamlit>=1.50,<2
+plotly>=5,<7

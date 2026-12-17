@@ -1,0 +1,92 @@
+{
+ "n_posts_matched": 28871,
+ "n_posts_matched_all_locations": 44322,
+ "n_companies_matched": 762,
+ "active_threshold": 10,
+ "active_definition": "at least 10 certified new-employment H-1B LCAs (new foreign hires, renewals excluded) in FY2025-26",
+ "rates_if_any_lca_counts": {
+  "share_explicit_no": 0.11963562051885976,
+  "share_explicit_yes": 0.03522565896574417,
+  "says_no_but_files": 0.7562246670526925,
+  "says_yes_but_files_little": 0.19665683382497542,
+  "silent_but_files": 0.7939504496860682
+ },
+ "rates": {
+  "share_explicit_no": {
+   "point": 0.11963562051885976,
+   "lo": 0.05209694062913987,
+   "hi": 0.21636214581936355
+  },
+  "share_explicit_yes": {
+   "point": 0.03522565896574417,
+   "lo": 0.011283740506686357,
+   "hi": 0.07734719167970922
+  },
+  "says_no_but_files": {
+   "point": 0.6103068905616676,
+   "lo": 0.16242730674528608,
+   "hi": 0.8313770913770911
+  },
+  "says_yes_but_files_little": {
+   "point": 0.25073746312684364,
+   "lo": 0.08874085802430849,
+   "hi": 0.76510944596305
+  },
+  "silent_but_files": {
+   "point": 0.5275750890887494,
+   "lo": 0.45371578902735243,
+   "hi": 0.5951768087861866
+  }
+ },
+ "counts": {
+  "no gap": 14072,
+  "silent-but-files": 12436,
+  "says-no-but-files": 2108,
+  "says-yes-but-files-little": 255
+ },
+ "label_counts": {
+  "silent": 23572,
+  "explicit_no": 3454,
+  "explicit_yes": 1017,
+  "auth_required": 828
+ },
+ "companies_no_match": [
+  "Archer Veterinary Clinic",
+  "ashby",
+  "Astranis",
+  "Bitwarden",
+  "BlackSky",
+  "GitLab",
+  "Lattice",
+  "LaunchDarkly",
+  "linear",
+  "lovable",
+  "pika",
+  "posthog"
+ ],
+ "sample": {
+  "employers_picked_by_us": 83,
+  "employers_added_by_filing_volume": 677,
+  "employers_total": 760,
+  "note": "Employers with a public Greenhouse or Ashby job board; tech-leaning. Labels for the added employers were produced by the same Claude labeler; 57 of their posts and 40 of their company matches were hand-checked (round 3)."
+ },
+ "employer_level_comparison": {
+  "headline": "Employers whose posts say 'no' vs employers whose posts do not, share still filing for new foreign hires",
+  "n_employers": 760,
+  "n_with_a_no_post": 117,
+  "active_share_with_no": 0.2905982905982906,
+  "active_share_without_no": 0.21461897356143078,
+  "difference": 0.07597931703685984,
+  "difference_ci95": [
+   -0.012652676103861317,
+   0.1651101757550703
+  ],
+  "p_two_sided_permutation": 0.07639236076392361,
+  "after_controlling_for_number_of_posts": {
+   "weighted_difference": 0.0046886766432009345,
+   "p_two_sided": 0.9047095290470953
+  },
+  "reading": "No reliable link between a 'no' line in job posts and whether the employer files for new foreign hires; employers with many posts are more likely to have both."
+ },
+ "caveat_post_level": "Post-level rates are dominated by a few employers with many identical posts (for example one employer has about 1,460 posts with the same no-sponsorship line); use the employer-level comparison for conclusions."
+}

@@ -1,0 +1,101 @@
+annotator,company_board,lca_employer,city_state,lca_job_titles,lca_count,job_link,human_same_company,human_note,system_says_match,exact_name_says_match
+Nuo,Lattice,"Lattice Labs US, Ltd.","Claymont, DE",Events Lead,2,https://lattice.com/job?gh_jid=8969771002,unsure,"Lattice Labs US, Ltd. 与招聘品牌 Lattice 的法律实体关系未能从公开信息确认；仅凭名称和城市不足以定论。",False,False
+Nuo,Robinhood,"Robinhood Markets, Inc.","Menlo Park, CA, Menlo Park c, CA",Software Engineer; Senior Software Engineer; Engineering Manager,977,https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685,yes,,True,False
+Nuo,Braze,"Braze, Inc","New York, NY",Lead People Business Partner; Full Stack Engineer 2; Software Engineer 1,7,https://job-boards.greenhouse.io/braze/jobs/8170786,yes,,True,True
+Nuo,Nuro,"Nuro, Inc.","Mountain View, CA",Software Engineer; Systems Engineer; Data Scientist,241,https://nuro.ai/careersitem?gh_jid=8227642,yes,,True,True
+Nuo,pika,PIKA International Inc.,"Stafford, TX",AI and Digital Transformation Engineer,1,https://jobs.ashbyhq.com/pika/cc4dffe4-2cad-4287-a28b-b875ee35b541,no,,False,False
+Nuo,ramp,Ramp Business Corporation,"NEW YORK, NY, New York, NY","Software Engineer; Senior Software Engineer; Software Engineer, Backend  L4",136,https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245,yes,,True,False
+Nuo,Nextdoor,"Nextdoor,  Inc.",,,0,https://about.nextdoor.com/careers-list/?gh_jid=8229367,yes,,True,True
+Nuo,baseten,Baseten Labs Inc.,"San Francisco, CA","Strategic Finance, GTM Lead",1,https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde,yes,,False,False
+Nuo,Mixpanel,Mixpanel Inc,"San Francisco, CA",Software Engineer,1,https://job-boards.greenhouse.io/mixpanel/jobs/8222210,yes,,True,True
+Nuo,lambda,"Lambda, Inc.","San Jose, CA, San Francisco, CA",Senior Software Engineer; Software Engineer; Chief Operating Officer,38,https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff,yes,,True,True
+Nuo,Carta,"Carta Healthcare, Inc.","San Francisco, CA",PRODUCTION ENGINEER ,3,https://job-boards.greenhouse.io/carta/jobs/8205819003,no,,False,False
+Nuo,harvey,Harvey AI Corporation,"San Francisco, CA","Software Engineer; Legal Engineer; Lead Integrations Engineer, Enterprise Systems",7,https://jobs.ashbyhq.com/harvey/e04146f6-f79a-4023-9523-fe691038b330,yes,,True,False
+Nuo,Nextdoor,"Nextdoor, Inc.","San Francisco, CA, New York, NY",Software Engineer; Machine Learning Engineer; Data Scientist,48,https://about.nextdoor.com/careers-list/?gh_jid=8229367,yes,,True,True
+Nuo,Robinhood,"ROBINHOOD MARKETS, INC","Menlo Park, CA",Product Manager,1,https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685,yes,,True,False
+Nuo,watershed,"Watershed Informatics, Inc.","Cambridge, MA",Software Engineer; Lead UX Designer,2,https://jobs.ashbyhq.com/Watershed/c78ed9ab-92ff-402d-88de-21220c10b56d,no,,False,False
+Nuo,lambda,RF-Lambda USA Inc.,"San Diego, CA",Sr. RF Hardware Design Engineer; EMC Hardware/Firmware Engineer; Electrical Hardware/Firmware Engineer,3,https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff,no,,False,False
+Nuo,Stripe,"Stripe, Inc.","South San Francisco , CA, South San Francisco, CA",Software Engineer; Backend/API Engineer; Backend / API Engineer,1178,https://stripe.com/jobs/search?gh_jid=8332467,yes,,True,True
+Nuo,Khan Academy,"Academy, Inc.","Columbia, MO",Early Childhood Educational Administrator,1,https://job-boards.greenhouse.io/khanacademy/jobs/8412250,no,,False,False
+Nuo,Flexport,Flexport Inc.,"San Francisco, CA",Sr. Software Engineer,1,https://job-boards.greenhouse.io/flexport/jobs/8009198,yes,,True,True
+Nuo,Braze,BRAZE INC,,,0,https://job-boards.greenhouse.io/braze/jobs/8170786,yes,,True,True
+Nuo,Fivetran ,Fivetran,"Oakland, CA","Sr. Solution Architect; Sales Engineer, Enterprise",2,https://www.fivetran.com/careers/job?gh_jid=8215273003,yes,,True,True
+Nuo,Zuora,"Zuora, Inc.","Redwood City, CA, Foster City, CA",Senior Software Engineer; Principal Solution Architect; Software Engineer III,137,https://boards.greenhouse.io/zuora/jobs/8325518?gh_jid=8325518,yes,,True,True
+Nuo,Sumo Logic,"Sumo Holdings, LLC","Chicago, IL",Treasury Futures Quantitative Researcher; Head of Treasury Futures Algorithmic Trading; Head of Diverse Products Algorithmic Trading,4,https://job-boards.greenhouse.io/sumologic/jobs/8392471,no,,False,False
+Nuo,Mixpanel,MIXPANEL,"San Francisco, CA",Software Engineer,1,https://job-boards.greenhouse.io/mixpanel/jobs/8222210,yes,,True,True
+Nuo,Scale AI,AI TECHNOLOGIES LLC,"DUNCANVILLE, TX",SOFTWARE ENGINEER; DATA ENGINEER; DATA ANALYST,52,https://job-boards.greenhouse.io/scaleai/jobs/4753839005,no,,False,False
+Nuo,Lucid Motors,LUCID TECHNOLOGIES INC,"Irving, TX",Software Developer; Systems Engineer; Business Objects Developer,21,https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007,no,,False,False
+Nuo,Coursera,Coursera Inc,"Mountain View, CA",Staff Infrastructure Security Engineer,1,https://job-boards.greenhouse.io/coursera/jobs/6281175004,yes,,True,True
+Nuo,sierra,"Sierra Technologies, Inc.","San Francisco, CA",Agent Engineer; Agent Strategist; Engineer,56,https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93,yes,,False,False
+Nuo,Dropbox,"Dropbox, Inc.","San Francisco, CA, San Francisco , CA",Software Engineer; Data Scientist; Engineering Manager,704,https://jobs.dropbox.com/listing/8433783?gh_jid=8433783,yes,,True,True
+Nuo,runway,"Rent the Runway, Inc.","Brooklyn, NY","Business Intelligence Analyst II; Senior Director, Information Security; Data Scientist, Consumer Analytics",10,https://jobs.ashbyhq.com/Runway/950876a1-709e-49b7-93f3-6e130efdf6fa,no,,False,False
+Nuo,Toast,"Toast, Inc","Boston, MA","Senior Manager, Financial Systems; Sr. Software Engineer (SE3); Senior Software Engineer",5,https://careers.toasttab.com/jobs?gh_jid=8031372,yes,,True,True
+Nuo,Scale AI,Scale AI,"Palo Alto, CA",Senior Machine Learning Research Engineer,3,https://job-boards.greenhouse.io/scaleai/jobs/4753839005,yes,,True,True
+Nuo,Greenhouse,"Greenhouse Software, Inc.","New York, NY, NEW YORK, NY",Product Manager III; Engineering Manager; FP&A Manager,8,https://job-boards.greenhouse.io/greenhouse/jobs/8234044?gh_jid=8234044,yes,,True,False
+Nuo,runway,"RENT THE RUNWAY, INC.","NEW YORK, NY, BROOKLYN, NY","SENIOR MANAGER, FULFILLMENT PROJECT ENGINEER; DATA SCIENTIST II; Dynamics 365 Finance and Operations (FO) Developer",8,https://jobs.ashbyhq.com/Runway/950876a1-709e-49b7-93f3-6e130efdf6fa,no,,False,False
+Nuo,harvey,"Harvey Nash, Inc.","Franklin, TN, Wayne, NJ",Packaging Engineer; Analysts - Business; Product Designer Consultant/Expert,38,https://jobs.ashbyhq.com/harvey/e04146f6-f79a-4023-9523-fe691038b330,no,,False,False
+Nuo,linear,Thomson Linear LLC,"Marengo, IL",Quality Engineer II; Manufacturing Engineer; Materials Supervisor,8,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
+Nuo,Scale AI,"Scale Labs, Inc.","Palo Alto, CA",Head of Central Oparations,3,https://job-boards.greenhouse.io/scaleai/jobs/4753839005,no,,False,False
+Nuo,Lucid Motors,Lucid Technologies LLC,"West Windsor, NJ, Plainsboro, NJ",QA Analyst; Software Developer; Systems Analyst,16,https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007,no,,False,False
+Nuo,Spire,Spire Inc.,"St. Louis, MO",Platform Integration Engineer III; Lead Developer EBS; Lead Engineer DevOps,24,https://spire.com/careers/job-openings/job/?gh_jid=7961005&gh_jid=7961005,no,,True,True
+Nuo,etched,Etched,"Cupertino, CA","MTS, Electrical Engineer",1,https://jobs.ashbyhq.com/Etched/7aeafe31-c2c6-43e0-bb31-01868dcfad39,yes,,True,True
+Nuo,MongoDB,MongoDB,,,0,https://www.mongodb.com/careers/job/?gh_jid=8462940,yes,,True,True
+Nuo,supabase,"Supabase, Inc.","Newark, DE",PostgreSQL Expert,1,https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49,yes,,True,True
+Nuo,linear,Linear Stats Inc,"Champaign, IL",Data Scientist,3,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
+Nuo,Sumo Logic,SUMO Group Inc.,"Austin, TX",Director of Product,1,https://job-boards.greenhouse.io/sumologic/jobs/8392471,no,,False,False
+Nuo,linear,Linear Signs Inc,,,0,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
+Nuo,Verkada,"Verkada, Inc.","San Mateo, CA",Software Engineer; Supply Chain Manager; Business Systems Software Engineer,89,https://job-boards.greenhouse.io/verkada/jobs/5256796007,yes,,True,True
+Nuo,hex,Hex Technologies Inc.,"San Francisco, CA","Software Engineer; Senior Software Engineer; Software Engineer, Foundations",7,https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777,yes,,True,False
+Nuo,Lattice,Lattice Point LLC,"New York, NY",Investment Associate,2,https://lattice.com/job?gh_jid=8969771002,no,,False,False
+Nuo,Fivetran ,Fivetran Inc,"Oakland, CA",Senior Analytics Operations & Program Manager; Senior System Engineer,2,https://www.fivetran.com/careers/job?gh_jid=8215273003,yes,,True,True
+Nuo,Appian Corporation ,Appian Infotech Inc.,"Alpharetta, GA",Senior Data Engineer; Java Developer; MDM Architect,16,https://job-boards.greenhouse.io/appian/jobs/8349909,no,,True,False
+Yizhi,mercor,Mercor.io Corporation,"San Francisco, CA",Software Engineer; Strategic Project Lead; Senior Strategic Project Lead,85,https://jobs.ashbyhq.com/mercor/426a1c6b-e285-4b88-9f94-9048b1d6dc8c,yes,,True,False
+Yizhi,linear,"LINEAR SIGNS, INC.","LINDENHURST, NY",MARKET RESEARCH ANALYST; DIRECTOR OF MARKETING; Visual Communications Strategist,4,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
+Yizhi,Duolingo,"Duolingo, Inc.","Pittsburgh, PA","Software Engineer; Software Engineer, Data Engineering; Software Engineer, Mobile Applications",260,https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002,yes,,True,True
+Yizhi,Coinbase,"Coinbase, Inc.","Oakland, CA, San Francisco, CA",Software Engineer; Senior Software Engineer; Staff Software Engineer,716,https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363,yes,,True,True
+Yizhi,crusoe,"Crusoe Energy Systems, LLC.","San Francisco, CA, Denver, CO",Construction Manager; Sr. Network Engineer; Customer Success Engineer,6,https://jobs.ashbyhq.com/Crusoe/b1b99030-d393-4329-80fe-5bc2e4c93b03,yes,,False,False
+Yizhi,suno,Suno Inc.,"Cambridge, MA",Senior Research Scientist; Software Engineer,3,https://jobs.ashbyhq.com/suno/fd50a42b-a5f9-4dc3-8c3f-763f4e06b4d8,yes,,True,True
+Yizhi,Khan Academy,"Khan Academy, Inc.","Mountain View, CA",Senior Software Engineer; Product Manager; Strategy and Operations Senior Manager,7,https://job-boards.greenhouse.io/khanacademy/jobs/8412250,yes,,True,True
+Yizhi,Kodiak,Kodiak Island Borough School District,"Kodiak, AK",Certified Teacher; Elementary Teacher; Music Teacher,63,https://job-boards.greenhouse.io/kodiak/jobs/4517637009,no,,False,False
+Yizhi,Stripe,Stripe Payments Company,"South San Francisco, CA",Software Engineer,2,https://stripe.com/jobs/search?gh_jid=8332467,yes,,True,False
+Yizhi,Scale AI,"Scale AI, Inc.","San Francisco , CA, San Francisco, CA",Software Engineer; Machine Learning Research Engineer; Strategic Projects Lead,325,https://job-boards.greenhouse.io/scaleai/jobs/4753839005,yes,,True,True
+Yizhi,Coursera,Coursera Inc.,"Mountain View, CA",Senior Software Engineer; Software Engineer; Software Engineer II,39,https://job-boards.greenhouse.io/coursera/jobs/6281175004,yes,,True,True
+Yizhi,Lattice,LATTICE SEMICONDUCTOR CORPORATION,"HILLSBORO, OR, SAN JOSE, CA",DESIGN ENGINEER; SOFTWARE DEVELOPMENT ENGINEER; APPLICATIONS ENGINEER,56,https://lattice.com/job?gh_jid=8969771002,no,,False,False
+Yizhi,Lyft,"Lyft, Inc.","San Francisco, CA",Software Engineer; Data Scientist; Data Analyst,91,https://app.careerpuck.com/job-board/lyft/job/8927794002?gh_jid=8927794002,yes,,True,True
+Yizhi,fireworks,Fireworks Galleries LLC,"Seattle, WA",data scientist,2,https://jobs.ashbyhq.com/fireworks/6e2c87dd-131f-42dd-aa71-47ba933ecb88,no,,False,False
+Yizhi,Peloton,"Peloton Interactive, Inc.","New York, NY",Software Engineer; Senior Software Engineer; Senior Site Reliability Engineer,386,https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399937,yes,,True,False
+Yizhi,etched,Etched Media Corporation,"San Jose, CA",Market Research Analyst,1,https://jobs.ashbyhq.com/Etched/7aeafe31-c2c6-43e0-bb31-01868dcfad39,no,,True,False
+Yizhi,Upstart,"UPSTART EDUCATION, INC.","SAN JOSE, CA",PRINCIPAL SOFTWARE ENGINEER,1,https://careers.upstart.com/jobs?gh_jid=8332411,no,,False,False
+Yizhi,Spire,"Spire Consulting Group, LLC","Austin, TX",Project Manager; Cost Consultant; Assistant Project Manager ,8,https://spire.com/careers/job-openings/job/?gh_jid=7961005&gh_jid=7961005,no,,True,False
+Yizhi,Fivetran ,"Fivetran, Inc.","Oakland, CA",Software Engineer II; Customer Support Engineer; Senior Customer Support Engineer,16,https://www.fivetran.com/careers/job?gh_jid=8215273003,yes,,True,True
+Yizhi,Asana,"Asana, Inc.","San Francisco, CA, New York, NY",Software Engineer; Data Scientist; Software Engineer ,384,https://www.asana.com/jobs/apply/8305286?gh_jid=8305286,yes,,True,True
+Yizhi,cohere,Cohere Technologies Inc.,"San Jose, CA, Santa Clara, CA",Software Quality Assurance Technical Lead Engineer; Technical Lead Wireless and Networking Engineer; Software Quality Assurance Manager,9,https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128,no,,False,False
+Yizhi,openai,"OpenAI, LP","San Francisco, CA","Member of Technical Staff (Research Engineer, Research Scien; Member of Technical Staff (Research Engineer); Member of Go To Market Staff",20,https://jobs.ashbyhq.com/openai/8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3,yes,,True,True
+Yizhi,lambda,LAMBDA SOFTWARE SERVICES,"ALPHARETTA, GA",QA AUTOMATION LEAD; CLOUD ARCHITECT; SYSTEMS ENGINEER,9,https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff,no,,True,False
+Yizhi,Kodiak,Kodiak Solutions LLC,"Indianapolis, IN",Senior DevOps Engineer; DevOps Engineer; Data Science Engineer,11,https://job-boards.greenhouse.io/kodiak/jobs/4517637009,no,,False,False
+Yizhi,MongoDB,"MongoDB, Inc.","NEW YORK, NY",Senior Software Engineer,1,https://www.mongodb.com/careers/job/?gh_jid=8462940,yes,,True,True
+Yizhi,Fastly,"Fastly, Inc","San Francisco, CA","Senior Product Manager - Serverless; Senior Software Engineer; Product Designer, Software",12,https://www.fastly.com/about/jobs/apply?gh_jid=8105433,yes,,True,True
+Yizhi,Kodiak,"Kodiak Robotics, Inc.","Mountain View, CA",Software Engineer; Software  Engineer; Senior Systems Engineer,29,https://job-boards.greenhouse.io/kodiak/jobs/4517637009,yes,,True,False
+Yizhi,Zscaler,"Zscaler, Inc.","San Jose, CA, Santa Clara, CA",Staff Software Development Engineer; Sr. Staff Software Development Engineer; Staff Software Engineer,871,https://job-boards.greenhouse.io/zscaler/jobs/5280084007,yes,,True,True
+Yizhi,Khan Academy,Khan Inc,"Natick, MA",Assistant Manager,2,https://job-boards.greenhouse.io/khanacademy/jobs/8412250,no,,False,False
+Yizhi,hex,"Hex, Inc","Miami, FL",Head of Business Development  and Product Strategy,1,https://jobs.ashbyhq.com/hex/5cd0e16b-9f39-4026-a6d0-e9ae7e6ad777,no,,False,True
+Yizhi,decagon,"Decagon AI, Inc.","San Francisco, CA",Member of Technical Staff (Software Engineer); Agent Product Manager; Strategy & Operations Analyst,34,https://jobs.ashbyhq.com/decagon/67c794bd-e423-44b2-8b80-d7b759994cde,yes,,True,False
+Yizhi,notion,Epic Notion LLC,"Charlotte, NC",Creative and Technology Lead,3,https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0,no,,False,False
+Yizhi,New Relic,New New Inc,"Norcross, GA, NORCROSS, GA",APPLICATIONS DEVELOPER,4,https://job-boards.greenhouse.io/newrelic/jobs/5497332008,no,,False,False
+Yizhi,linear,Linear B Partners LP,"New York, NY",Quantitative Investment Analyst; Investment Analyst,3,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
+Yizhi,Upstart,"Upstart Network, Inc.","San Mateo, CA, Burlingame, CA",Senior Software Engineer; Software Engineer; Senior Research Scientist,444,https://careers.upstart.com/jobs?gh_jid=8332411,yes,,True,False
+Yizhi,Samsara,SAMSARA INC.,"San Francisco, CA",Software Engineer; Senior Data Engineer; Senior Business Systems Analyst,99,https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753,yes,,True,True
+Yizhi,Kodiak,"Kodiak Robotics, inc.","Mountain View, CA",Senior Software Engineer; Staff Sensor Hardware Engineer; Sr. Localization Engineer,9,https://job-boards.greenhouse.io/kodiak/jobs/4517637009,yes,,True,False
+Yizhi,Reddit,"Reddit, Inc.","San Francisco, CA",Machine Learning Engineer; Senior Software Engineer; Software Engineer,67,https://job-boards.greenhouse.io/reddit/jobs/8153017,yes,,True,True
+Yizhi,Flexport,"FLEXPORT, INC.","San Francisco, CA",Software Engineer; Senior Software Engineer; Supply Chain Operations Associate,75,https://job-boards.greenhouse.io/flexport/jobs/8009198,yes,,True,True
+Yizhi,sierra,Sierra Consulting Inc,"Itasca, IL",Software Developer; Business Systems Analyst;  Software  Developer,103,https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93,no,,False,False
+Yizhi,sierra,"Sierra-Cedar, LLC","Alpharetta, GA",PeopleSoft Administrator; Cloud Engineer; Oracle Cloud Tech Lead,52,https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93,no,,False,False
+Yizhi,"Chime Financial, Inc","Chime Financial, Inc.","San Francisco, CA",Senior Software Engineer; Software Engineer; Senior Data Analyst,425,https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002,yes,,True,True
+Yizhi,watershed,"Watershed Informatics, Inc","Cambridge, MA",Bioinformatician,1,https://jobs.ashbyhq.com/Watershed/c78ed9ab-92ff-402d-88de-21220c10b56d,no,,False,False
+Yizhi,"Chime Financial, Inc","Chime, Inc.",,,0,https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002,unsure,"Chime, Inc. 名称可能与 Chime Financial, Inc. 属关联实体，但本行没有城市和职位信息，未找到足够证据确认法律实体关系。",False,False
+Yizhi,openai,"OpenAI, L.L.C.","San Francisco, CA",Member of Go To Market Staff,2,https://jobs.ashbyhq.com/openai/8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3,yes,,True,True
+Yizhi,lambda,LAMBDA SOFTWARE SERVICES LLC,"ALPHARETTA, GA",CLOUD ARCHITECT; SYSTEMS ENGINEER; QA AUTOMATION LEAD,8,https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff,no,,True,False
+Yizhi,Airbnb,"AIRBNB PAYMENTS, INC.","San Francisco, CA",Staff Platform Manager; Senior Manager Platform Management,4,https://careers.airbnb.com/positions/8365363?gh_jid=8365363,yes,,True,False
+Yizhi,Kodiak,Kodiak Sciences Inc.,"Palo Alto, CA","Engineer, Digital Health; Senior Accountant; Scientist II, Discovery Medicine",24,https://job-boards.greenhouse.io/kodiak/jobs/4517637009,no,,False,False
+Yizhi,Affirm,"Affirm Background Screening, Inc.","Ashland, WI",DevOps Developer; Software Developer,2,https://job-boards.greenhouse.io/affirm/jobs/8161169003,no,,True,False
+Yizhi,linear,Linear Labs LLC,"Fort Worth, TX",Electrical Engineer; Mechanical Engineer; Mechanical Analysis Engineering Manager,16,https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff,no,,False,False
